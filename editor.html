@@ -1,0 +1,321 @@
+<!DOCTYPE html><html lang="en" class="light"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#dde9ff",
+                      "on-error-container": "#93000a",
+                      "secondary-fixed-dim": "#ffb5a0",
+                      "secondary-fixed": "#ffdbd1",
+                      "secondary-container": "#fd5928",
+                      "error-container": "#ffdad6",
+                      "surface": "#f8f9ff",
+                      "on-primary-fixed-variant": "#401bcc",
+                      "surface-dim": "#c6dbfe",
+                      "tertiary": "#5b5a6c",
+                      "outline": "#787587",
+                      "inverse-surface": "#1b314d",
+                      "on-error": "#ffffff",
+                      "on-tertiary-container": "#fffbff",
+                      "on-secondary-fixed": "#3b0900",
+                      "on-primary-fixed": "#170065",
+                      "inverse-primary": "#c7bfff",
+                      "tertiary-fixed": "#e3e0f5",
+                      "surface-bright": "#f8f9ff",
+                      "on-surface-variant": "#474555",
+                      "tertiary-container": "#747385",
+                      "inverse-on-surface": "#ebf1ff",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#b12e00",
+                      "outline-variant": "#c8c4d8",
+                      "primary-fixed": "#e4dfff",
+                      "on-surface": "#031c37",
+                      "on-tertiary-fixed-variant": "#464556",
+                      "primary": "#563ce1",
+                      "surface-tint": "#593fe4",
+                      "on-secondary": "#ffffff",
+                      "tertiary-fixed-dim": "#c7c4d9",
+                      "surface-container-highest": "#d3e3ff",
+                      "on-tertiary-fixed": "#1a1a29",
+                      "background": "#f8f9ff",
+                      "primary-container": "#7059fb",
+                      "on-primary-container": "#fffbff",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed-dim": "#c7bfff",
+                      "on-primary": "#ffffff",
+                      "surface-container-low": "#eff3ff",
+                      "on-secondary-container": "#541100",
+                      "surface-container": "#e6eeff",
+                      "on-secondary-fixed-variant": "#872100",
+                      "on-background": "#031c37"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "canvas-margin": "32px",
+                      "header-height": "64px",
+                      "gutter": "16px",
+                      "base": "8px",
+                      "sidebar-tabs": "73px",
+                      "sidebar-content": "360px"
+              },
+              "fontFamily": {
+                      "title-lg": ["Inter"],
+                      "headline-lg-mobile": ["Inter"],
+                      "label-caps": ["Inter"],
+                      "headline-lg": ["Inter"],
+                      "body-base": ["Inter"],
+                      "button": ["Inter"],
+                      "headline-sm": ["Inter"],
+                      "headline-md": ["Inter"],
+                      "body-sm": ["Inter"]
+              },
+              "fontSize": {
+                      "title-lg": ["20px", {"lineHeight": "24px", "fontWeight": "600"}],
+                      "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                      "label-caps": ["12px", {"lineHeight": "30px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                      "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                      "body-base": ["14px", {"lineHeight": "21px", "fontWeight": "400"}],
+                      "button": ["14px", {"lineHeight": "14px", "fontWeight": "500"}],
+                      "headline-sm": ["24px", {"lineHeight": "28px", "fontWeight": "600"}],
+                      "headline-md": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                      "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+      }catch(_e){}</script><meta charset="utf-8"></head><body class="bg-surface text-on-surface">
+<!-- TopNavBar (Horizontal Anchor) -->
+<header class="flex justify-between items-center px-canvas-margin w-full fixed top-0 z-50 bg-surface h-header-height border-b border-outline-variant">
+<div class="flex items-center gap-gutter">
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">SalesPoster AI</h1>
+<div class="h-6 w-[1px] bg-outline-variant mx-2"></div>
+<nav class="hidden md:flex items-center gap-6">
+<span class="font-body-base text-body-base text-primary font-bold">Workspace Status</span>
+</nav>
+</div>
+<!-- Editor Toolbar Controls -->
+<div class="flex items-center bg-surface-container-low rounded-xl px-2 py-1 gap-1">
+<button class="p-2 hover:bg-surface-container-high rounded-lg transition-colors group">
+<span class="material-symbols-outlined text-on-surface-variant group-active:scale-95">undo</span>
+</button>
+<button class="p-2 hover:bg-surface-container-high rounded-lg transition-colors group">
+<span class="material-symbols-outlined text-on-surface-variant group-active:scale-95">redo</span>
+</button>
+<div class="w-[1px] h-4 bg-outline-variant mx-1"></div>
+<div class="flex items-center gap-2 px-2">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">zoom_in</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">85%</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="help">help</span>
+</button>
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a user for a corporate software profile. The individual has a friendly expression and is dressed in professional business casual attire. The background is a soft, blurred office environment with natural lighting, maintaining a clean and minimalist aesthetic consistent with a high-end AI workstation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFOxsIPdGumPkafZGDupJXeRRxkjzYj3BEwKdO1KQn5ST9d_lWKIkBrG8ep6hTHIhQyhUtKps0MQM_1R7GcmoWD5-FFOVmgbNBIzEvGtnWkdmNcAp-NOtfoEph6JACXV6UP0JvkaJ-cOHzt8wjbHcf1xVzhTd2HFTcHl91rMfJREeFQbQ43nBK7X-4E1FQMqIiVETfJLFSfQLYxEfy36ncYUVPg24DR1zXD59S4oYZljH-gwstBPvb">
+</div>
+</div>
+</header>
+<div class="flex pt-header-height h-full">
+<!-- SideNavBar (Icon-only Left Column) -->
+<aside class="flex flex-col h-full w-sidebar-tabs fixed left-0 top-0 z-40 py-base items-center bg-surface-container-lowest border-r border-outline-variant pt-[80px]">
+<div class="flex flex-col gap-4 w-full px-2">
+<!-- Dashboard Tab -->
+<button class="w-full aspect-square flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all duration-200" onclick="window.location.href='dashboard.html'">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="text-[10px] font-semibold mt-1">Dash</span>
+</button>
+<!-- Editor Tab (Active) -->
+<button class="w-full aspect-square flex flex-col items-center justify-center bg-primary text-on-primary rounded-xl transition-all duration-200 translate-x-1 shadow-sm" onclick="window.location.href='editor.html'">
+<span class="material-symbols-outlined" data-icon="edit_note" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+<span class="text-[10px] font-semibold mt-1">Editor</span>
+</button>
+<!-- Portal Tab -->
+<button class="w-full aspect-square flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all duration-200" onclick="window.location.href='approval_portal.html'">
+<span class="material-symbols-outlined" data-icon="hub">hub</span>
+<span class="text-[10px] font-semibold mt-1">Portal</span>
+</button>
+<!-- Settings Tab -->
+<button class="w-full aspect-square flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all duration-200" onclick="window.location.href='settings.html'">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="text-[10px] font-semibold mt-1">Settings</span>
+</button>
+</div>
+<div class="mt-auto flex flex-col gap-4 w-full px-2 pb-6">
+<button class="w-full aspect-square flex items-center justify-center text-on-surface-variant hover:text-primary transition-all" onclick="window.location.href='dashboard.html'">
+<span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+</button>
+<button class="w-full aspect-square flex items-center justify-center text-on-surface-variant hover:text-primary transition-all" onclick="window.location.href='editor.html'">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 ml-sidebar-tabs mr-sidebar-content canvas-bg relative overflow-hidden flex items-center justify-center p-canvas-margin">
+<!-- Animated Atmosphere Layer -->
+<div class="absolute inset-0 opacity-30 pointer-events-none">
+
+</div>
+<!-- Poster Preview Canvas -->
+<div class="relative bg-white shadow-2xl rounded-sm overflow-hidden flex flex-col group" style="aspect-ratio: 2/3; height: 85%;">
+<!-- AI Product Visual Placeholder -->
+<div class="flex-1 relative overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="High-end professional product photography of a sleek, matte black wireless speaker floating in a void of soft charcoal grey. Minimalist studio lighting creates dramatic highlights on the metallic edges. The composition is elegant and corporate modern, emphasizing precision engineering and premium materials. Soft focus in the background adds depth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1p8doeR2wh92zBvcTmrnCmn4jlnaR7Muwltjvu-XrrtV-lYesJK81niHitWchDsCPDuAX9zVuP1R1_CoRj5C7bb9RpG2017h6EpnnmtALgOiCgrjNiN4-qO92-hWdnkAr-KJWJ1uEjdh0RSf9wTMuvlmum6koAE_lZ1F-r91SFUJeLQobtfNSufBluX6viOD1SBGCOgZpFNbhFBzkktlKSDzbBVIKA5t75q9AfmPvugMIX35bdT34">
+<!-- Text Overlay -->
+<div class="absolute top-12 left-12 right-12 text-on-surface">
+<p class="font-label-caps text-label-caps uppercase tracking-[4px] mb-2 text-primary">Limited Edition</p>
+<h2 class="font-headline-md text-headline-md leading-tight max-w-[80%]">Purity of Sound, Reimagined.</h2>
+</div>
+<!-- Selection Indicator UI -->
+<div class="absolute inset-0 border-2 border-primary border-dashed opacity-0 group-hover:opacity-40 transition-opacity pointer-events-none"></div>
+</div>
+<!-- Bottom Content Strip -->
+<div class="h-32 bg-white flex items-center justify-between px-12 border-t sidebar-border">
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-surface">$299.00</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Available via Portal</span>
+</div>
+<div class="bg-primary text-on-primary px-6 py-3 rounded-full font-button text-button">
+                        Buy Now
+                    </div>
+</div>
+</div>
+<!-- Floating Tooltips/Indicators -->
+<div class="absolute bottom-base left-1/2 -translate-x-1/2 flex gap-4">
+<div class="bg-surface-container-lowest px-4 py-2 rounded-full border sidebar-border flex items-center gap-2 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+<span class="font-label-caps text-[10px] text-on-surface-variant uppercase">AI Sync Active</span>
+</div>
+</div>
+</main>
+<!-- Right Side Panel (AI Creative Tools) -->
+<aside class="fixed right-0 top-header-height bottom-0 w-sidebar-content bg-surface-container-lowest border-l sidebar-border flex flex-col z-30">
+<div class="p-gutter flex flex-col h-full">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-title-lg text-title-lg text-on-surface">AI Creative Tools</h3>
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</div>
+<!-- Scrollable Content Section -->
+<div class="flex-1 overflow-y-auto custom-scrollbar pr-2">
+<!-- Regenerate Copy Section -->
+<div class="mb-8">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">text_fields</span>
+<h4 class="font-label-caps text-label-caps text-on-surface-variant uppercase">Regenerate Copy</h4>
+</div>
+<div class="space-y-3">
+<div class="p-4 bg-surface-container rounded-xl border border-transparent hover:border-primary-container transition-all cursor-pointer group">
+<p class="font-body-sm text-on-surface italic">"Experience audio like never before with crystal clear precision."</p>
+<div class="mt-3 flex justify-end opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="text-primary font-button text-xs flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">check</span> Apply
+                                    </button>
+</div>
+</div>
+<button class="w-full py-3 border border-outline-variant rounded-xl font-button text-button text-on-surface-variant hover:bg-surface-container-high transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">refresh</span>
+                                More Variations
+                            </button>
+</div>
+</div>
+<!-- Define Layout Section -->
+<div class="mb-8">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">dashboard_customize</span>
+<h4 class="font-label-caps text-label-caps text-on-surface-variant uppercase">Define Layout</h4>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="aspect-square bg-surface-container-high rounded-lg border-2 border-primary p-2 flex flex-col justify-between">
+<div class="w-full h-1/2 bg-surface-container-highest rounded-sm"></div>
+<div class="w-2/3 h-2 bg-primary rounded-full"></div>
+<div class="w-full h-2 bg-outline-variant rounded-full"></div>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg border border-outline-variant p-2 flex items-center justify-center hover:bg-surface-container-high cursor-pointer transition-colors">
+<div class="w-full h-full flex flex-col gap-2">
+<div class="flex gap-2">
+<div class="w-1/2 h-8 bg-outline-variant rounded-sm"></div>
+<div class="w-1/2 h-8 bg-outline-variant rounded-sm"></div>
+</div>
+<div class="w-full flex-1 bg-outline-variant rounded-sm"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Swap Product Visuals -->
+<div class="mb-8">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-on-surface-variant text-sm">image_search</span>
+<h4 class="font-label-caps text-label-caps text-on-surface-variant uppercase">Swap Product Visuals</h4>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="aspect-square rounded-lg overflow-hidden cursor-pointer relative group">
+<img class="w-full h-full object-cover" data-alt="A different angle of a sleek matte black wireless speaker, emphasizing the side profile and texture. High-end lighting, minimalist grey background, corporate modern style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjJ67_YYtpCSC70OsOkB3wZx2Iffr_vIvXXgNy5JfrTTQRYTvtNhwBheT05HXt3jq3Zy1UHCjxLhgiJgA2InOC6xbvLywYjXumPJ4HdgSVbVYcreVm3YtWI7Ddk17QLSbvTy8gO_nXAfHewPkJNrd8g6J0qzPWBK2doe-D-Jimno8Kn4Sg7ivrAyJ4Cv36if9XC40LiLx6U8HVIuwHXNi-3gkLIQbAq8tyVDeu3iJBzGbCvTb1D5nw">
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white">add</span>
+</div>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden cursor-pointer relative group">
+<img class="w-full h-full object-cover" data-alt="Close up detail of the speaker grill and branding of a luxury tech device. Macro photography, sharp focus, metallic textures, high-end studio lighting, soft charcoal color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa0QfpaCSmRhzRE6khd3w9kGiJUWAxZ8dictj8-EfrPKZorlJDmD5JBc9RAPodl_GK9hdAWs4l1GvWa1HAlBTBtT33nQtJkTlW5f80XdKho3yWfbr7txPqSAJA_1rXkfegm72mDR3WnOyWuFOAZM9FrwwreD9q5GTcCMIGaA335ZJVikrZt7B11dEVQlhZ5Ah1bF9ops3kT-4-259pC4AmTUhUZM3c79cdKfDYeqgY523-4J6OubfP">
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white">add</span>
+</div>
+</div>
+<div class="aspect-square rounded-lg border-2 border-dashed border-outline-variant flex flex-col items-center justify-center hover:bg-surface-container transition-colors cursor-pointer text-on-surface-variant">
+<span class="material-symbols-outlined">add_photo_alternate</span>
+<span class="font-label-caps text-[10px] mt-1">Upload</span>
+</div>
+<div class="aspect-square rounded-lg border-2 border-dashed border-primary/40 flex flex-col items-center justify-center hover:bg-primary-container/10 transition-colors cursor-pointer text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_fix_high</span>
+<span class="font-label-caps text-[10px] mt-1">AI Gen</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer CTA -->
+<div class="mt-auto pt-gutter border-t sidebar-border">
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-button text-button hover:opacity-90 transition-all flex items-center justify-center gap-2 shadow-lg shadow-primary/20 active:scale-95 duration-100" onclick="window.location.href='{{DATA:SCREEN:SCREEN_14}}'">
+                        Export Final Poster
+                        <span class="material-symbols-outlined text-sm">rocket_launch</span>
+</button>
+</div>
+</div>
+</aside>
+</div>
+<!-- Micro-interaction Scripts -->
+<script>
+        // Simple micro-interaction for tool buttons
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mousedown', () => {
+                button.classList.add('scale-95');
+            });
+            button.addEventListener('mouseup', () => {
+                button.classList.remove('scale-95');
+            });
+            button.addEventListener('mouseleave', () => {
+                button.classList.remove('scale-95');
+            });
+        });
+
+        // Theme-aware atmosphere toggle (visual only for this demo)
+        const canvas = document.querySelector('main');
+        canvas.addEventListener('mousemove', (e) => {
+            const x = (e.clientX / window.innerWidth) * 20;
+            const y = (e.clientY / window.innerHeight) * 20;
+            const preview = canvas.querySelector('.relative.bg-white');
+            if (preview) {
+                preview.style.transform = `perspective(1000px) rotateY(${(x-10)/2}deg) rotateX(${-(y-10)/2}deg)`;
+            }
+        });
+    </script>
+
+</body></html>

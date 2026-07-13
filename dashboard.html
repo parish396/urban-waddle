@@ -1,0 +1,368 @@
+<!DOCTYPE html><html lang="en" class="light"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dde9ff",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#ffb5a0",
+                    "secondary-fixed": "#ffdbd1",
+                    "secondary-container": "#fd5928",
+                    "error-container": "#ffdad6",
+                    "surface": "#f8f9ff",
+                    "on-primary-fixed-variant": "#401bcc",
+                    "surface-dim": "#c6dbfe",
+                    "tertiary": "#5b5a6c",
+                    "outline": "#787587",
+                    "inverse-surface": "#1b314d",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#fffbff",
+                    "on-secondary-fixed": "#3b0900",
+                    "on-primary-fixed": "#170065",
+                    "inverse-primary": "#c7bfff",
+                    "tertiary-fixed": "#e3e0f5",
+                    "surface-bright": "#f8f9ff",
+                    "on-surface-variant": "#474555",
+                    "tertiary-container": "#747385",
+                    "inverse-on-surface": "#ebf1ff",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#b12e00",
+                    "outline-variant": "#c8c4d8",
+                    "primary-fixed": "#e4dfff",
+                    "on-surface": "#031c37",
+                    "on-tertiary-fixed-variant": "#464556",
+                    "primary": "#563ce1",
+                    "surface-variant": "#d3e3ff",
+                    "surface-tint": "#593fe4",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#c7c4d9",
+                    "surface-container-highest": "#d3e3ff",
+                    "on-tertiary-fixed": "#1a1a29",
+                    "background": "#f8f9ff",
+                    "primary-container": "#7059fb",
+                    "on-primary-container": "#fffbff",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#c7bfff",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#eff3ff",
+                    "on-secondary-container": "#541100",
+                    "surface-container": "#e6eeff",
+                    "on-secondary-fixed-variant": "#872100",
+                    "on-background": "#031c37"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "canvas-margin": "32px",
+                    "header-height": "64px",
+                    "gutter": "16px",
+                    "base": "8px",
+                    "sidebar-tabs": "73px",
+                    "sidebar-content": "360px"
+            },
+            "fontFamily": {
+                    "title-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-base": ["Inter"],
+                    "button": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "title-lg": ["20px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "30px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-base": ["14px", {"lineHeight": "21px", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-sm": ["24px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                    "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    }catch(_e){}</script><meta charset="utf-8"></head><body class="text-on-surface">
+<!-- Top Navigation Bar -->
+<header class="flex justify-between items-center px-canvas-margin w-full fixed top-0 z-50 bg-surface border-b border-outline-variant h-header-height">
+<div class="flex items-center gap-gutter">
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">SalesPoster AI</h1>
+<div class="hidden md:flex items-center gap-base ml-8">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-body-base text-body-base font-bold text-primary">Workspace Status</span>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant">notifications</button>
+<button class="material-symbols-outlined p-2 rounded-full hover:bg-surface-container-high transition-colors text-on-surface-variant">help</button>
+</div>
+<div class="h-8 w-px bg-outline-variant"></div>
+<div class="flex items-center gap-3">
+<div class="text-right">
+<p class="font-body-sm font-semibold">Alex Rivera</p>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-wider">Senior Lead</p>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-primary overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a modern marketing professional with a friendly smile, clean lighting, against a soft-focus office background. The aesthetic is high-end corporate with a touch of creative energy. Soft blues and warm skin tones dominate the palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCw46mGObOLfSxpks8ZwWp_3ToIZLWEdjHIFKrcs8oXLdGkFmJk6vqWKLH_rLgJG2_FI0vYRZJpItNo8-hx1ymvuFgx_Amo-1PbF_kmLJXBGUM71zARP_JkQNWYGiG7B6SZDEX5Wzv6PEemRMuNT7lJc0F9nqsC_Fffs6W2k7N1NYP49vzp6ShedlleLRQ3sS53jWZNFZUKgPIfK67YxYCf04lmIVS55LQhzjPiUAetiLr3YgywVKHM">
+</div>
+</div>
+</div>
+</header>
+<!-- Side Navigation Bar -->
+<aside class="flex flex-col h-full w-[73px] fixed left-0 top-0 z-40 py-base items-center bg-surface-container-lowest border-r border-outline-variant pt-[80px]">
+<div class="flex flex-col gap-6 flex-grow">
+<!-- Dashboard (Active) -->
+<a class="flex flex-col items-center justify-center w-12 h-12 bg-primary-container text-on-primary-container rounded-xl transition-all duration-200 group" href="dashboard.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+</a>
+<!-- Editor -->
+<a class="flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-primary transition-all duration-200" href="editor.html">
+<span class="material-symbols-outlined">edit_note</span>
+</a>
+<!-- Portal -->
+<a class="flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-primary transition-all duration-200" href="approval_portal.html">
+<span class="material-symbols-outlined">hub</span>
+</a>
+<!-- Settings -->
+<a class="flex flex-col items-center justify-center w-12 h-12 text-on-surface-variant hover:text-primary transition-all duration-200" href="settings.html">
+<span class="material-symbols-outlined">settings</span>
+</a>
+</div>
+<div class="flex flex-col gap-6 mb-4">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-all">contact_support</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-error transition-all">logout</button>
+</div>
+</aside>
+<!-- Main Workspace -->
+<main class="ml-[73px] pt-header-height h-screen overflow-hidden flex">
+<!-- Dashboard Content Canvas -->
+<section class="flex-grow overflow-y-auto custom-scrollbar bg-background p-canvas-margin">
+<div class="max-w-6xl mx-auto">
+<header class="mb-gutter flex justify-between items-end">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Dashboard Overview</h2>
+<p class="font-body-base text-body-base text-on-surface-variant">Welcome back, Alex. Here's your workspace performance today.</p>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-button text-button flex items-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                        New Poster
+                    </button>
+</header>
+<!-- High-level Summary Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-canvas-margin">
+<!-- Approved -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant flex justify-between items-start group hover:border-primary transition-colors">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">Approved</p>
+<h3 class="text-4xl font-bold text-on-surface">128</h3>
+<div class="mt-4 flex items-center gap-1 text-[12px] font-medium text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded-full w-fit">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                                +12%
+                            </div>
+</div>
+<div class="p-3 rounded-xl bg-surface-container text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+</div>
+<!-- Pending Approval -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant flex justify-between items-start group hover:border-primary transition-colors">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">Pending Approval</p>
+<h3 class="text-4xl font-bold text-on-surface">42</h3>
+<div class="mt-4 flex items-center gap-1 text-[12px] font-medium text-secondary bg-secondary-container/10 px-2 py-0.5 rounded-full w-fit">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                Active Now
+                            </div>
+</div>
+<div class="p-3 rounded-xl bg-surface-container text-secondary group-hover:bg-secondary group-hover:text-on-secondary transition-colors">
+<span class="material-symbols-outlined">pending_actions</span>
+</div>
+</div>
+<!-- New Requests -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant flex justify-between items-start group hover:border-primary transition-colors">
+<div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-1">New Requests</p>
+<h3 class="text-4xl font-bold text-on-surface">15</h3>
+<div class="mt-4 flex items-center gap-1 text-[12px] font-medium text-primary bg-primary-container/10 px-2 py-0.5 rounded-full w-fit">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+                                Priority
+                            </div>
+</div>
+<div class="p-3 rounded-xl bg-surface-container text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors">
+<span class="material-symbols-outlined">description</span>
+</div>
+</div>
+</div>
+<!-- Recent Poster Requests Grid -->
+<div>
+<div class="flex items-center justify-between mb-gutter">
+<h3 class="font-title-lg text-title-lg text-on-surface">Recent Requests</h3>
+<div class="flex gap-2">
+<button class="p-2 border border-outline-variant rounded-lg hover:bg-white transition-colors"><span class="material-symbols-outlined text-[20px]">filter_list</span></button>
+<button class="p-2 border border-outline-variant rounded-lg hover:bg-white transition-colors"><span class="material-symbols-outlined text-[20px]">search</span></button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Poster Card 1 -->
+<div class="group bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden hover:shadow-lg transition-all duration-300">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional sales poster for ErgoChair Pro, featuring a sleek, ergonomic office chair in a bright, modern glass-walled office. The lighting is crisp and airy, with soft shadows and a high-end corporate aesthetic. The colors are muted blues, silvers, and deep charcoal. The design is minimalist and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaqqcWn8Ps21YVezy5W2TBITb39rMUg-EyxK4ogJkbFlfLmxw47lSNNc56fg5mwygdcPuUpZnYlE4JnADuySoBJJ45tIs1nJVVdGrc03Fhr7-RayHBrzPzWY6c9XPstOTG0jY5zw3FBCeQSIkTxqYtGi80lHpvA8mQsbJsUEplfNR3pnVbt_kh2pNfbl0a-sSrjE2ovNivEtASJAXY7myKuPs5H8Wb9Xvo2wC8yvFm__BhWBCKzHen">
+<div class="absolute top-3 right-3">
+<span class="bg-white/90 backdrop-blur-sm text-secondary font-bold text-[10px] px-2 py-1 rounded-full uppercase tracking-tighter">Priority</span>
+</div>
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-semibold text-on-surface">ErgoChair Pro Promotion</h4>
+<span class="bg-primary/10 text-primary text-[10px] font-bold px-2 py-1 rounded uppercase">Drafting</span>
+</div>
+<p class="text-on-surface-variant text-[12px] mb-4">Request #4902 • Updated 2h ago</p>
+<div class="flex gap-2">
+<a href="editor.html" class="flex-grow py-2 rounded-lg bg-surface-container text-on-surface text-[12px] font-semibold hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center">Edit Poster</a>
+<button class="p-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Poster Card 2 -->
+<div class="group bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden hover:shadow-lg transition-all duration-300">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist tech-themed advertisement for an AI-powered software launch. Features abstract digital waves in shades of deep violet and bright cyan against a clean light-gray background. The style is sharp, professional, and future-oriented, using high-key studio lighting and smooth gradients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQYNoKKpSq42dU47jJg9iL5MxQAYy3YOAoWTuvkVl_vweicwdDXtmrouHI-b2P9SJHl1eCDgG58e4wdyGBFudFUoWb3KJp-FXvVLIq97CFqPyOPGnuSkx5Qo1gbjOTXx6hXe8BpTrXbwh2HSZjsT5rTtO5vnUdzj3lvjQmYjBz45t4Hif7kxxAJL0g_ROVkr96hc__G7Wkh21TLb0IajTkupr9I_ax2Rl04otRKhSqQ-CAGsCPYTbu">
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-semibold text-on-surface">Nexus AI Launch Series</h4>
+<span class="bg-emerald-100 text-emerald-700 text-[10px] font-bold px-2 py-1 rounded uppercase">Approved</span>
+</div>
+<p class="text-on-surface-variant text-[12px] mb-4">Request #4881 • Updated 5h ago</p>
+<div class="flex gap-2">
+<button class="flex-grow py-2 rounded-lg bg-surface-container text-on-surface text-[12px] font-semibold hover:bg-primary hover:text-on-primary transition-colors">View Details</button>
+<button class="p-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Poster Card 3 -->
+<div class="group bg-surface-container-lowest rounded-xl border border-outline-variant overflow-hidden hover:shadow-lg transition-all duration-300">
+<div class="relative h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern lifestyle sales banner for a sustainable home coffee brewer. Warm morning sunlight streams through a kitchen window, illuminating a sleek stainless steel brewer on a white marble countertop. Aesthetic is organic, clean, and professional, using earth tones, whites, and brass accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfQ7yarfFHeO8PKZ7dZ4IRfnG6GHn2mL7fsZDJE4zg-kYArkpkb6lL2GQ_qNZRBYhNMPhr56lzzln4yxAQBWJ5nvoo9Nxq2iW4Kk8IitbUnXZSaEWGEX247vN5EyHcNX7ZBUjEQ9qGA9Rd8DQY2dWPmOEyYeLo_aE4nJWhSSw6btSd6n0dTgqT0IVIAMf7M_M4GcoAu3Uvt8d3Kdom9RG7bRPPczK_7MdJCpZJ1cq53RlnEyqusxsa">
+</div>
+<div class="p-5">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-semibold text-on-surface">GreenBrew Social Ads</h4>
+<span class="bg-secondary/10 text-secondary text-[10px] font-bold px-2 py-1 rounded uppercase">Pending</span>
+</div>
+<p class="text-on-surface-variant text-[12px] mb-4">Request #4875 • Updated 1d ago</p>
+<div class="flex gap-2">
+<a href="approval_portal.html" class="flex-grow py-2 rounded-lg bg-surface-container text-on-surface text-[12px] font-semibold hover:bg-primary hover:text-on-primary transition-colors flex items-center justify-center">Review</a>
+<button class="p-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_horiz</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Right Tool Sidebar -->
+<aside class="w-sidebar-content border-l border-outline-variant bg-surface-container-lowest flex flex-col pt-gutter">
+<div class="px-6 pb-gutter border-b border-outline-variant">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-primary text-[20px]">table_chart</span>
+<h3 class="font-label-caps text-label-caps text-on-surface-variant">Upcoming Content</h3>
+</div>
+<div class="flex items-center justify-between">
+<p class="text-[10px] text-on-surface-variant uppercase font-bold tracking-widest">Synced from Google Sheets</p>
+<span class="flex h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+</div>
+</div>
+<div class="flex-grow overflow-y-auto custom-scrollbar p-6 space-y-4">
+<!-- Sync Item 1 -->
+<div class="p-4 rounded-xl bg-surface hover:bg-surface-container-high transition-all border border-outline-variant cursor-pointer group">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] font-bold text-primary uppercase">Oct 24, 2024</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+</div>
+<h5 class="font-semibold text-[13px] text-on-surface mb-1">Winter Collection Reveal</h5>
+<p class="text-on-surface-variant text-[11px] line-clamp-2">Campaign launch for the Scandinavian minimalist apparel line. Requires high-contrast lifestyle shots.</p>
+</div>
+<!-- Sync Item 2 -->
+<div class="p-4 rounded-xl bg-surface hover:bg-surface-container-high transition-all border border-outline-variant cursor-pointer group">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] font-bold text-primary uppercase">Oct 26, 2024</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+</div>
+<h5 class="font-semibold text-[13px] text-on-surface mb-1">Q4 Flash Sale Boost</h5>
+<p class="text-on-surface-variant text-[11px] line-clamp-2">Aggressive price-point focused banners for the year-end liquidation event across all channels.</p>
+</div>
+<!-- Sync Item 3 -->
+<div class="p-4 rounded-xl bg-surface hover:bg-surface-container-high transition-all border border-outline-variant cursor-pointer group">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] font-bold text-primary uppercase">Nov 02, 2024</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+</div>
+<h5 class="font-semibold text-[13px] text-on-surface mb-1">Influencer Collab Series</h5>
+<p class="text-on-surface-variant text-[11px] line-clamp-2">Templates for partner shout-outs. Theme: "Community &amp; Precision". Focus on user-generated content frames.</p>
+</div>
+<!-- Sync Item 4 -->
+<div class="p-4 rounded-xl bg-surface hover:bg-surface-container-high transition-all border border-outline-variant cursor-pointer group">
+<div class="flex justify-between items-start mb-2">
+<span class="text-[10px] font-bold text-primary uppercase">Nov 05, 2024</span>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">open_in_new</span>
+</div>
+<h5 class="font-semibold text-[13px] text-on-surface mb-1">New Region Launch</h5>
+<p class="text-on-surface-variant text-[11px] line-clamp-2">Localized promotional posters for the Tokyo market expansion. Subtle aesthetics, high elegance.</p>
+</div>
+</div>
+<div class="p-6 border-t border-outline-variant">
+<button class="w-full py-2.5 rounded-lg border border-primary text-primary font-button text-button hover:bg-primary-container/5 transition-colors">
+                    Manage Sync Settings
+                </button>
+</div>
+</aside>
+</main>
+<!-- Footer (Universal Anchor) -->
+<footer class="flex justify-between items-center px-canvas-margin py-gutter w-full bg-surface border-t border-outline-variant fixed bottom-0 z-50">
+<div class="flex items-center gap-gutter">
+<span class="font-label-caps text-label-caps font-bold text-on-surface">SALESPOSTER AI</span>
+<span class="text-on-surface-variant text-body-sm">© 2024 SalesPoster AI. All rights reserved.</span>
+</div>
+<div class="flex gap-gutter items-center">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Terms of Service</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">API Documentation</a>
+</div>
+</footer>
+<script>
+        // Micro-interaction for hover states and simple card animations
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-2px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Simulating some dynamic behavior for the status "pulse"
+        setInterval(() => {
+            const pulse = document.querySelector('.animate-pulse');
+            if (pulse) {
+                pulse.classList.toggle('opacity-50');
+            }
+        }, 1500);
+    </script>
+</body></html>

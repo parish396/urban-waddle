@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Settings &amp; Integrations | SalesPoster AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow: hidden; /* Lock workspace to 100vh */
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e2e6f1;
+            border-radius: 10px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #c8c4d8;
+        }
+        .active-tab-indicator {
+            position: absolute;
+            right: -1px;
+            width: 3px;
+            height: 32px;
+            background-color: #563ce1;
+            border-radius: 4px 0 0 4px;
+        }
+    </style>
+<!-- Shared Components Logic: Injecting Tailwind Config -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-high": "#dde9ff",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed-dim": "#ffb5a0",
+                    "secondary-fixed": "#ffdbd1",
+                    "secondary-container": "#fd5928",
+                    "error-container": "#ffdad6",
+                    "surface": "#f8f9ff",
+                    "on-primary-fixed-variant": "#401bcc",
+                    "surface-dim": "#c6dbfe",
+                    "tertiary": "#5b5a6c",
+                    "outline": "#787587",
+                    "inverse-surface": "#1b314d",
+                    "on-error": "#ffffff",
+                    "on-tertiary-container": "#fffbff",
+                    "on-secondary-fixed": "#3b0900",
+                    "on-primary-fixed": "#170065",
+                    "inverse-primary": "#c7bfff",
+                    "tertiary-fixed": "#e3e0f5",
+                    "surface-bright": "#f8f9ff",
+                    "on-surface-variant": "#474555",
+                    "tertiary-container": "#747385",
+                    "inverse-on-surface": "#ebf1ff",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#b12e00",
+                    "outline-variant": "#c8c4d8",
+                    "primary-fixed": "#e4dfff",
+                    "on-surface": "#031c37",
+                    "on-tertiary-fixed-variant": "#464556",
+                    "primary": "#563ce1",
+                    "surface-variant": "#d3e3ff",
+                    "surface-tint": "#593fe4",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed-dim": "#c7c4d9",
+                    "surface-container-highest": "#d3e3ff",
+                    "on-tertiary-fixed": "#1a1a29",
+                    "background": "#f8f9ff",
+                    "primary-container": "#7059fb",
+                    "on-primary-container": "#fffbff",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "primary-fixed-dim": "#c7bfff",
+                    "on-primary": "#ffffff",
+                    "surface-container-low": "#eff3ff",
+                    "on-secondary-container": "#541100",
+                    "surface-container": "#e6eeff",
+                    "on-secondary-fixed-variant": "#872100",
+                    "on-background": "#031c37"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "canvas-margin": "32px",
+                    "header-height": "64px",
+                    "gutter": "16px",
+                    "base": "8px",
+                    "sidebar-tabs": "73px",
+                    "sidebar-content": "360px"
+            },
+            "fontFamily": {
+                    "title-lg": ["Inter"],
+                    "headline-lg-mobile": ["Inter"],
+                    "label-caps": ["Inter"],
+                    "headline-lg": ["Inter"],
+                    "body-base": ["Inter"],
+                    "button": ["Inter"],
+                    "headline-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "title-lg": ["20px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "34px", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "30px", "letterSpacing": "0.5px", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "700"}],
+                    "body-base": ["14px", {"lineHeight": "21px", "fontWeight": "400"}],
+                    "button": ["14px", {"lineHeight": "14px", "fontWeight": "500"}],
+                    "headline-sm": ["24px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "headline-md": ["32px", {"lineHeight": "38px", "fontWeight": "700"}],
+                    "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-surface text-on-surface flex h-screen overflow-hidden">
+<!-- SideNavBar (Shared Component) -->
+<aside class="flex flex-col h-full w-[73px] fixed left-0 top-0 z-40 py-base items-center bg-surface-container-lowest border-r border-outline-variant">
+<div class="mb-gutter">
+<div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+</div>
+<nav class="flex flex-col gap-4 flex-1">
+<!-- Dashboard Tab -->
+<button class="w-12 h-12 flex items-center justify-center text-on-surface-variant hover:text-primary transition-all" onclick="window.location.href='dashboard.html'">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+</button>
+<!-- Editor Tab -->
+<button class="w-12 h-12 flex items-center justify-center text-on-surface-variant hover:text-primary transition-all" onclick="window.location.href='editor.html'">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+</button>
+<!-- Portal Tab -->
+<button class="w-12 h-12 flex items-center justify-center text-on-surface-variant hover:text-primary transition-all" onclick="window.location.href='approval_portal.html'">
+<span class="material-symbols-outlined" data-icon="hub">hub</span>
+</button>
+<!-- Settings Tab (ACTIVE) -->
+<button class="w-12 h-12 flex items-center justify-center bg-primary-container text-on-primary-container rounded-xl transition-all translate-x-1" onclick="window.location.href='settings.html'">
+<span class="material-symbols-outlined" data-icon="settings" style="font-variation-settings: 'FILL' 1;">settings</span>
+</button>
+</nav>
+<div class="mt-auto flex flex-col gap-4 items-center pb-base">
+<button class="w-12 h-12 flex items-center justify-center text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+</button>
+<button class="w-12 h-12 flex items-center justify-center text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="logout">logout</span>
+</button>
+</div>
+</aside>
+<!-- TopNavBar (Shared Component) -->
+<header class="flex justify-between items-center px-canvas-margin w-[calc(100%-73px)] ml-[73px] h-header-height fixed top-0 z-30 bg-surface border-b border-outline-variant">
+<div class="flex items-center gap-4">
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary">SalesPoster AI</h1>
+<span class="h-4 w-px bg-outline-variant"></span>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">settings</span>
+<span class="font-body-base text-body-base">Workspace Settings</span>
+</div>
+</div>
+<div class="flex items-center gap-base">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container-high transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest overflow-hidden border border-outline-variant">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a corporate user in a modern office, soft bokeh background with neutral tones, high-resolution photography, sharp focus on the face." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu7w3jdN2p0DiEuDQ-1zQ0s-0zzyEosFtBQ4sg93i2v80JBOrRRp9IUAVIeP1zVom1O3HmHy0O5lpFPmI5W3QKZB0XABsyaj9kxcG5NzcNVoeyb86XRUHswnFu0sOHzdMETb2i4ehUg7EbM2k7qdEhOuyJh3uGC0XUdaLMw358GrMi9D7aJp111wPCZkFRaGg_ug3Q1qaUKy6C3X8Pp9LxYrvNMQs7EoH1ljd_gZUpjeKHjA3T8eek"/>
+</div>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 ml-[73px] mt-header-height flex h-[calc(100vh-64px)] overflow-hidden bg-[#F5F6FA]">
+<!-- Tool Sidebar (Fixed 360px) -->
+<aside class="w-[360px] h-full bg-surface-container-lowest border-r border-outline-variant flex flex-col">
+<div class="p-gutter border-b border-outline-variant">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-2">CONFIGURATION</h2>
+<div class="space-y-1">
+<button class="w-full text-left px-3 py-2 rounded-lg bg-primary-container/10 text-primary flex items-center gap-3 font-body-base font-semibold transition-all">
+<span class="material-symbols-outlined text-[20px]">account_tree</span>
+                        Integrations
+                    </button>
+<button class="w-full text-left px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low flex items-center gap-3 font-body-base transition-all">
+<span class="material-symbols-outlined text-[20px]">group</span>
+                        Team Members
+                    </button>
+<button class="w-full text-left px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low flex items-center gap-3 font-body-base transition-all">
+<span class="material-symbols-outlined text-[20px]">credit_card</span>
+                        Billing &amp; Plans
+                    </button>
+<button class="w-full text-left px-3 py-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low flex items-center gap-3 font-body-base transition-all">
+<span class="material-symbols-outlined text-[20px]">security</span>
+                        API Security
+                    </button>
+</div>
+</div>
+<div class="p-gutter flex-1 custom-scrollbar overflow-y-auto">
+<h2 class="font-label-caps text-label-caps text-on-surface-variant mb-4">SYSTEM HEALTH</h2>
+<div class="bg-surface-container p-4 rounded-xl space-y-4">
+<div class="flex justify-between items-center">
+<span class="font-body-sm text-body-sm text-on-surface-variant">API Latency</span>
+<span class="font-body-sm text-body-sm font-semibold text-primary">24ms</span>
+</div>
+<div class="w-full bg-surface-variant h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary w-4/5 h-full"></div>
+</div>
+<div class="flex items-center gap-2 text-[12px] text-[#2E7D32]">
+<span class="w-2 h-2 rounded-full bg-[#4CAF50]"></span>
+                        All systems operational
+                    </div>
+</div>
+<div class="mt- gutter">
+<div class="relative overflow-hidden rounded-xl border border-outline-variant h-40 mt-gutter">
+
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-4">
+<p class="text-white font-body-sm text-body-sm">Pro Tip: Use the spreadsheet sync for automated content pipelines.</p>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Canvas (Fluid) -->
+<section class="flex-1 p-canvas-margin custom-scrollbar overflow-y-auto">
+<div class="max-w-4xl mx-auto">
+<header class="mb-gutter">
+<h1 class="font-headline-md text-headline-md text-on-surface mb-2">Integrations</h1>
+<p class="font-body-base text-body-base text-on-surface-variant">Connect your external tools to synchronize data and deploy content across platforms seamlessly.</p>
+</header>
+<!-- Bento-style Grid for Integrations -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Google Sheets Integration Card -->
+<div class="col-span-1 md:col-span-2 bg-surface-container-lowest border border-outline-variant rounded-xl p-6 transition-shadow hover:shadow-[0_2px_12px_rgba(0,0,0,0.06)]">
+<div class="flex items-start justify-between mb-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-[#E8F5E9] rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-[#2E7D32] text-[28px]" style="font-variation-settings: 'FILL' 1;">table_chart</span>
+</div>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface">Google Sheets Connection</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sync sales leads and content prompts directly from your spreadsheets.</p>
+</div>
+</div>
+<div class="px-3 py-1 bg-[#E8F5E9] text-[#2E7D32] rounded-full text-[12px] font-semibold flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                                Configured
+                            </div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-caps text-[11px] text-on-surface-variant">SPREADSHEET ID</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border border-outline-variant rounded-lg px-4 py-3 font-body-base focus:ring-2 focus:ring-primary/20 focus:border-primary outline-none transition-all" type="text" value="1xR9_pLz8Kw5M3nQ...9v0jP"/>
+<button class="absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+</button>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-[11px] text-on-surface-variant">SYNC FREQUENCY</label>
+<div class="flex items-center gap-4 h-[46px]">
+<span class="font-body-base text-body-base text-on-surface">Every 15 minutes</span>
+<!-- Toggle Switch -->
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" type="checkbox"/>
+<div class="w-11 h-6 bg-surface-variant peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary"></div>
+</label>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-6 border-t border-outline-variant flex justify-end gap-3">
+<button class="px-4 py-2 font-button text-button border border-outline-variant rounded-lg hover:bg-surface-container-high transition-colors">Test Connection</button>
+<button class="px-4 py-2 font-button text-button bg-primary text-white rounded-lg hover:opacity-90 transition-opacity">Save Changes</button>
+</div>
+</div>
+<!-- Vercel Deployment Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 transition-shadow hover:shadow-[0_2px_12px_rgba(0,0,0,0.06)]">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10 h-10 bg-black rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[24px]">change_history</span>
+</div>
+<span class="px-2 py-0.5 bg-[#E3F2FD] text-[#1976D2] rounded-md text-[11px] font-bold">CONNECTED</span>
+</div>
+<h3 class="font-title-lg text-title-lg mb-1">Vercel Deployment</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Automated production builds for generated storefronts.</p>
+<div class="space-y-3 mb-6">
+<div class="flex justify-between items-center text-[12px]">
+<span class="text-on-surface-variant">Last Deployment</span>
+<span class="text-on-surface font-medium">12 mins ago</span>
+</div>
+<div class="flex justify-between items-center text-[12px]">
+<span class="text-on-surface-variant">Environment</span>
+<span class="text-on-surface font-medium">Production</span>
+</div>
+</div>
+<button class="w-full py-2 border border-outline-variant rounded-lg font-button text-button hover:bg-surface-container-high transition-colors flex items-center justify-center gap-2">
+                            View Dashboard
+                            <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</button>
+</div>
+<!-- Netlify Integration Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 transition-shadow hover:shadow-[0_2px_12px_rgba(0,0,0,0.06)]">
+<div class="flex items-center justify-between mb-4">
+<div class="w-10 h-10 bg-[#00C7B7]/10 rounded-lg flex items-center justify-center text-[#00C7B7]">
+<span class="material-symbols-outlined text-[24px]">cloud_done</span>
+</div>
+<span class="px-2 py-0.5 bg-[#E0F2F1] text-[#00796B] rounded-md text-[11px] font-bold">CONNECTED</span>
+</div>
+<h3 class="font-title-lg text-title-lg mb-1">Netlify CMS</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Staging environment and content management sync.</p>
+<div class="space-y-3 mb-6">
+<div class="flex justify-between items-center text-[12px]">
+<span class="text-on-surface-variant">Sync Status</span>
+<span class="text-[#2E7D32] font-medium">Active</span>
+</div>
+<div class="flex justify-between items-center text-[12px]">
+<span class="text-on-surface-variant">Connected Sites</span>
+<span class="text-on-surface font-medium">4 Projects</span>
+</div>
+</div>
+<button class="w-full py-2 border border-outline-variant rounded-lg font-button text-button hover:bg-surface-container-high transition-colors">Configure Webhooks</button>
+</div>
+<!-- Slack Integration (Not Connected) -->
+<div class="bg-surface-container-lowest border border-outline-variant border-dashed rounded-xl p-6 flex flex-col items-center justify-center text-center opacity-70 hover:opacity-100 transition-opacity">
+<div class="w-12 h-12 bg-surface-container rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-on-surface-variant text-[28px]">chat</span>
+</div>
+<h3 class="font-title-lg text-title-lg mb-1">Slack Notifications</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">Get instant updates on poster performance.</p>
+<button class="px-6 py-2 bg-on-surface text-surface rounded-lg font-button text-button hover:opacity-90 transition-opacity">Connect App</button>
+</div>
+<!-- API Key Management -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6">
+<h3 class="font-title-lg text-title-lg mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">key</span>
+                            API Access
+                        </h3>
+<div class="p-4 bg-surface-container-low rounded-lg border border-outline-variant/30 font-mono text-[13px] text-on-surface-variant break-all mb-4">
+                            sk-proj-7a8b9c10d11e12f13g14h15i16j17k18...
+                        </div>
+<div class="flex gap-2">
+<button class="flex-1 py-2 bg-primary text-white rounded-lg font-button text-button shadow-sm">Reveal Key</button>
+<button class="px-3 py-2 border border-outline-variant rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">refresh</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Footer (Shared Component) -->
+<footer class="mt-12 pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-4 pb-canvas-margin">
+<div class="text-on-surface-variant font-body-sm text-body-sm">
+                        © 2024 SalesPoster AI. All rights reserved.
+                    </div>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary underline font-body-sm text-body-sm transition-colors" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary underline font-body-sm text-body-sm transition-colors" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary underline font-body-sm text-body-sm transition-colors" href="#">API Documentation</a>
+</div>
+</footer>
+</div>
+</section>
+</main>
+<script>
+        // Micro-interactions and notification simulation
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('mousedown', () => {
+                btn.style.transform = 'scale(0.96)';
+            });
+            btn.addEventListener('mouseup', () => {
+                btn.style.transform = 'scale(1)';
+            });
+            btn.addEventListener('mouseleave', () => {
+                btn.style.transform = 'scale(1)';
+            });
+        });
+
+        // Toggle handling demonstration
+        const toggle = document.querySelector('input[type="checkbox"]');
+        if(toggle) {
+            toggle.addEventListener('change', (e) => {
+                console.log('Sync toggled:', e.target.checked);
+            });
+        }
+    </script>
+</body></html>
